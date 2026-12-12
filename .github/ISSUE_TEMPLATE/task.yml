@@ -1,0 +1,17 @@
+name: "📋 Task"
+description: A piece of work that is not a bug or a new feature (chore, content, config, research)
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs to be done and why?
+    validations:
+      required: true
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
